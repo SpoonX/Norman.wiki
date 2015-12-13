@@ -49,3 +49,5 @@ Also, I want to make it easy to write tests for the application using Norman. Us
 ### Sober
 No magic. There can be magic behavior that does what you want, but that has to be something you have to enable.
 
+### Structure
+I want, if anything, for this lib to provide structure. Not everyone likes ORM systems, and that's fine. So I want this to be more than just an ORM. Repositories and entities can 
