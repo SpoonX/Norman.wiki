@@ -33,3 +33,16 @@ Each adapter supplies its own migration strategy. I want to have the ORM generat
 
 On top of that, I want the tool (CLI) to allow you to dump instructions for `create` and `alter`. This is useful when setting up a new environment.
 
+## Goals
+I wouldn't be building this if I didn't have a reason. I should keep these in mind during development.
+
+### Typing
+An IDE can't make sense of what sails does. It's globals all over the place, and requires don't work for models. On top of that, it just doesn't make sense. I want everything to be verbose. Everything to make sense, and have typing enabled.
+
+Classes extend from other classes. And thus so will an entity (allowing the IDE to tell us there's a .save() method for instance).
+
+### Testing
+
+### Sober
+No magic. There can be magic behavior that does what you want, but that has to be something you have to enable.
+
