@@ -42,6 +42,9 @@ An IDE can't make sense of what sails does. It's globals all over the place, and
 Classes extend from other classes. And thus so will an entity (allowing the IDE to tell us there's a .save() method for instance).
 
 ### Testing
+I want to write the ORM test driven. First I'll design the API, then I'll write the tests. Then I'll implement the code.
+
+Also, I want to make it easy to write tests for the application using Norman. Using classes will help us go a long way, because those can be mocked easier.
 
 ### Sober
 No magic. There can be magic behavior that does what you want, but that has to be something you have to enable.
